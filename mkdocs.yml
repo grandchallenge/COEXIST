@@ -1,9 +1,10 @@
 site_name: COEXIST | Grand Challenge Labs
-site_url: https://grandchallenge.github.io/COEXIST/
+site_url: https://grandchallenge.ai/COEXIST/
 repo_url: https://github.com/grandchallenge/COEXIST
 theme:
   name: mkdocs
 nav:
   - Foundations: index.md
   - Evidence: evidence.md
+  - Mathematical foundations: mathematics.md
   - CX-006: cx-006.md
