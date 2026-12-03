@@ -14,5 +14,6 @@ jobs:
         with:
           python-version: '3.10'
       - run: pip install -r requirements.txt
+      - run: python scripts/validate_agent_continuity_adoption.py
       - run: bash scripts/verify.sh
       - run: bash scripts/replay.sh
