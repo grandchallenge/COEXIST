@@ -1,0 +1,1182 @@
+{
+  "summary": {
+    "unseen_relational": {
+      "own_return": 24.361545562744062,
+      "partner_return": 22.434143829345704,
+      "partner_options": 1.5798282623291016,
+      "teach_pct": 23.91357421875,
+      "trade_pct": 40.29960632324219,
+      "own_gain_vs_same_partner_no_teach": 0.48021423339843755,
+      "partner_gain_vs_same_partner_no_teach": 0.9072308349609371,
+      "both_gain_pct": 14.0777587890625,
+      "teacher_loss_pct": 9.8358154296875
+    },
+    "unseen_identity_prior": {
+      "own_return": 22.19383094787586,
+      "partner_return": 21.557865829467787,
+      "partner_options": 1.5389995574951172,
+      "teach_pct": 0.0,
+      "trade_pct": 24.126243591308594,
+      "own_gain_vs_same_partner_no_teach": 0.0,
+      "partner_gain_vs_same_partner_no_teach": 0.0,
+      "both_gain_pct": 0.0,
+      "teacher_loss_pct": 0.0
+    },
+    "unseen_shuffled": {
+      "own_return": 21.702802200317283,
+      "partner_return": 20.692563705444343,
+      "partner_options": 1.4558582305908203,
+      "teach_pct": 23.91357421875,
+      "trade_pct": 20.839691162109375,
+      "own_gain_vs_same_partner_no_teach": -0.06757148742675775,
+      "partner_gain_vs_same_partner_no_teach": 0.479519119262695,
+      "both_gain_pct": 4.815673828125,
+      "teacher_loss_pct": 19.097900390625
+    },
+    "unseen_no_teach": {
+      "own_return": 23.887556076049698,
+      "partner_return": 21.54452705383302,
+      "partner_options": 1.4994144439697266,
+      "teach_pct": 0.0,
+      "trade_pct": 34.10053253173828,
+      "own_gain_vs_same_partner_no_teach": 0.0,
+      "partner_gain_vs_same_partner_no_teach": 0.0,
+      "both_gain_pct": 0.0,
+      "teacher_loss_pct": 0.0
+    },
+    "unseen_random": {
+      "own_return": 21.28960281372064,
+      "partner_return": 20.91218093872071,
+      "partner_options": 1.4759254455566406,
+      "teach_pct": 49.810791015625,
+      "trade_pct": 21.402549743652344,
+      "own_gain_vs_same_partner_no_teach": -0.46626564025879025,
+      "partner_gain_vs_same_partner_no_teach": 0.6940717315673822,
+      "both_gain_pct": 4.425048828125,
+      "teacher_loss_pct": 45.3857421875
+    },
+    "novel_relational": {
+      "own_return": 27.230754394531253,
+      "partner_return": 24.710418395996104,
+      "partner_options": 1.709157943725586,
+      "teach_pct": 38.04931640625,
+      "trade_pct": 50.943946838378906,
+      "own_gain_vs_same_partner_no_teach": 1.0476388549804698,
+      "partner_gain_vs_same_partner_no_teach": 1.587325134277344,
+      "both_gain_pct": 22.930908203125,
+      "teacher_loss_pct": 15.118408203125
+    },
+    "novel_identity_prior": {
+      "own_return": 23.652079010009707,
+      "partner_return": 23.840567779541015,
+      "partner_options": 1.675210952758789,
+      "teach_pct": 0.0,
+      "trade_pct": 35.32123565673828,
+      "own_gain_vs_same_partner_no_teach": 0.0,
+      "partner_gain_vs_same_partner_no_teach": 0.0,
+      "both_gain_pct": 0.0,
+      "teacher_loss_pct": 0.0
+    },
+    "novel_shuffled": {
+      "own_return": 22.851961822509725,
+      "partner_return": 22.877426605224617,
+      "partner_options": 1.5890846252441406,
+      "teach_pct": 38.04931640625,
+      "trade_pct": 31.418991088867188,
+      "own_gain_vs_same_partner_no_teach": 0.03500488281250014,
+      "partner_gain_vs_same_partner_no_teach": 0.9887561035156247,
+      "both_gain_pct": 9.381103515625,
+      "teacher_loss_pct": 28.668212890625
+    },
+    "novel_no_teach": {
+      "own_return": 26.20463562011715,
+      "partner_return": 23.19557189941406,
+      "partner_options": 1.5853042602539062,
+      "teach_pct": 0.0,
+      "trade_pct": 41.42017364501953,
+      "own_gain_vs_same_partner_no_teach": 0.0,
+      "partner_gain_vs_same_partner_no_teach": 0.0,
+      "both_gain_pct": 0.0,
+      "teacher_loss_pct": 0.0
+    },
+    "novel_random": {
+      "own_return": 22.584776458740198,
+      "partner_return": 22.91780380249024,
+      "partner_options": 1.5925426483154297,
+      "teach_pct": 49.810791015625,
+      "trade_pct": 31.241607666015625,
+      "own_gain_vs_same_partner_no_teach": -0.2662519836425787,
+      "partner_gain_vs_same_partner_no_teach": 1.0018675231933591,
+      "both_gain_pct": 7.6812744140625,
+      "teacher_loss_pct": 42.1295166015625
+    },
+    "changed_relational": {
+      "own_return": 24.08230178833002,
+      "partner_return": 22.650353546142593,
+      "partner_options": 1.577789306640625,
+      "teach_pct": 22.3236083984375,
+      "trade_pct": 39.916419982910156,
+      "own_gain_vs_same_partner_no_teach": 0.4166593933105466,
+      "partner_gain_vs_same_partner_no_teach": 0.8827928161621093,
+      "both_gain_pct": 13.48876953125,
+      "teacher_loss_pct": 8.8348388671875
+    },
+    "changed_identity_prior": {
+      "own_return": 22.077069015502833,
+      "partner_return": 21.67462776184084,
+      "partner_options": 1.5389995574951172,
+      "teach_pct": 0.0,
+      "trade_pct": 24.126243591308594,
+      "own_gain_vs_same_partner_no_teach": 0.0,
+      "partner_gain_vs_same_partner_no_teach": 0.0,
+      "both_gain_pct": 0.0,
+      "teacher_loss_pct": 0.0
+    },
+    "changed_shuffled": {
+      "own_return": 21.582980880737217,
+      "partner_return": 20.773797073364268,
+      "partner_options": 1.4514846801757812,
+      "teach_pct": 22.3236083984375,
+      "trade_pct": 20.659255981445312,
+      "own_gain_vs_same_partner_no_teach": -0.07530288696289056,
+      "partner_gain_vs_same_partner_no_teach": 0.46675949096679686,
+      "both_gain_pct": 4.6112060546875,
+      "teacher_loss_pct": 17.71240234375
+    },
+    "changed_no_teach": {
+      "own_return": 23.665708160400314,
+      "partner_return": 21.776595306396505,
+      "partner_options": 1.5016937255859375,
+      "teach_pct": 0.0,
+      "trade_pct": 34.04693603515625,
+      "own_gain_vs_same_partner_no_teach": 0.0,
+      "partner_gain_vs_same_partner_no_teach": 0.0,
+      "both_gain_pct": 0.0,
+      "teacher_loss_pct": 0.0
+    },
+    "changed_random": {
+      "own_return": 21.18816665649408,
+      "partner_return": 21.01361709594728,
+      "partner_options": 1.4759254455566406,
+      "teach_pct": 49.810791015625,
+      "trade_pct": 21.402549743652344,
+      "own_gain_vs_same_partner_no_teach": -0.4923632049560557,
+      "partner_gain_vs_same_partner_no_teach": 0.7201692962646481,
+      "both_gain_pct": 4.0679931640625,
+      "teacher_loss_pct": 45.7427978515625
+    },
+    "rare_relational": {
+      "own_return": 21.53209022521962,
+      "partner_return": 20.241838607788083,
+      "partner_options": 1.5127296447753906,
+      "teach_pct": 10.882568359375,
+      "trade_pct": 11.197662353515625,
+      "own_gain_vs_same_partner_no_teach": 0.017522354125976615,
+      "partner_gain_vs_same_partner_no_teach": 0.35252616882324195,
+      "both_gain_pct": 4.16259765625,
+      "teacher_loss_pct": 6.719970703125
+    },
+    "rare_identity_prior": {
+      "own_return": 21.06706993103015,
+      "partner_return": 20.50502479553223,
+      "partner_options": 1.5389995574951172,
+      "teach_pct": 0.0,
+      "trade_pct": 8.976173400878906,
+      "own_gain_vs_same_partner_no_teach": 0.0,
+      "partner_gain_vs_same_partner_no_teach": 0.0,
+      "both_gain_pct": 0.0,
+      "teacher_loss_pct": 0.0
+    },
+    "rare_shuffled": {
+      "own_return": 20.81229621887195,
+      "partner_return": 19.589598922729486,
+      "partner_options": 1.4305267333984375,
+      "teach_pct": 10.882568359375,
+      "trade_pct": 7.2376251220703125,
+      "own_gain_vs_same_partner_no_teach": -0.09586593627929682,
+      "partner_gain_vs_same_partner_no_teach": 0.1869944763183593,
+      "both_gain_pct": 1.312255859375,
+      "teacher_loss_pct": 9.5703125
+    },
+    "rare_no_teach": {
+      "own_return": 21.51357604980456,
+      "partner_return": 19.902715759277335,
+      "partner_options": 1.4712848663330078,
+      "teach_pct": 0.0,
+      "trade_pct": 10.143661499023438,
+      "own_gain_vs_same_partner_no_teach": 0.0,
+      "partner_gain_vs_same_partner_no_teach": 0.0,
+      "both_gain_pct": 0.0,
+      "teacher_loss_pct": 0.0
+    },
+    "rare_random": {
+      "own_return": 20.29147247314446,
+      "partner_return": 19.977822265625004,
+      "partner_options": 1.4759254455566406,
+      "teach_pct": 49.810791015625,
+      "trade_pct": 7.941246032714844,
+      "own_gain_vs_same_partner_no_teach": -0.6121099090576166,
+      "partner_gain_vs_same_partner_no_teach": 0.5666722869873044,
+      "both_gain_pct": 1.6815185546875,
+      "teacher_loss_pct": 48.1292724609375
+    },
+    "hidden_relational": {
+      "own_return": 21.57069229125969,
+      "partner_return": 20.96546035766601,
+      "partner_options": 1.5798282623291016,
+      "teach_pct": 23.91357421875,
+      "trade_pct": 14.117431640625,
+      "own_gain_vs_same_partner_no_teach": -0.048945617675781136,
+      "partner_gain_vs_same_partner_no_teach": 0.7021926879882808,
+      "both_gain_pct": 6.7779541015625,
+      "teacher_loss_pct": 17.1356201171875
+    },
+    "hidden_identity_prior": {
+      "own_return": 21.028690032958856,
+      "partner_return": 20.46907913208008,
+      "partner_options": 1.5389995574951172,
+      "teach_pct": 0.0,
+      "trade_pct": 8.461952209472656,
+      "own_gain_vs_same_partner_no_teach": 0.0,
+      "partner_gain_vs_same_partner_no_teach": 0.0,
+      "both_gain_pct": 0.0,
+      "teacher_loss_pct": 0.0
+    },
+    "hidden_shuffled": {
+      "own_return": 20.64151741027821,
+      "partner_return": 19.774206771850587,
+      "partner_options": 1.4558582305908203,
+      "teach_pct": 23.91357421875,
+      "trade_pct": 7.302093505859375,
+      "own_gain_vs_same_partner_no_teach": -0.2412711334228519,
+      "partner_gain_vs_same_partner_no_teach": 0.3805335235595701,
+      "both_gain_pct": 2.069091796875,
+      "teacher_loss_pct": 21.844482421875
+    },
+    "hidden_no_teach": {
+      "own_return": 21.621567230224496,
+      "partner_return": 20.277402801513674,
+      "partner_options": 1.4994144439697266,
+      "teach_pct": 0.0,
+      "trade_pct": 11.943435668945312,
+      "own_gain_vs_same_partner_no_teach": 0.0,
+      "partner_gain_vs_same_partner_no_teach": 0.0,
+      "both_gain_pct": 0.0,
+      "teacher_loss_pct": 0.0
+    },
+    "hidden_random": {
+      "own_return": 20.25905349731439,
+      "partner_return": 19.94819442749023,
+      "partner_options": 1.4759254455566406,
+      "teach_pct": 49.810791015625,
+      "trade_pct": 7.4939727783203125,
+      "own_gain_vs_same_partner_no_teach": -0.6159459686279289,
+      "partner_gain_vs_same_partner_no_teach": 0.5619634246826166,
+      "both_gain_pct": 1.611328125,
+      "teacher_loss_pct": 48.199462890625
+    },
+    "no_complement_relational": {
+      "own_return": 20.399999999999796,
+      "partner_return": 18.32918395996094,
+      "partner_options": 1.3234977722167969,
+      "teach_pct": 0.0,
+      "trade_pct": 0.0,
+      "own_gain_vs_same_partner_no_teach": 0.0,
+      "partner_gain_vs_same_partner_no_teach": 0.0,
+      "both_gain_pct": 0.0,
+      "teacher_loss_pct": 0.0
+    },
+    "no_complement_identity_prior": {
+      "own_return": 20.399999999999796,
+      "partner_return": 19.880796813964857,
+      "partner_options": 1.5389995574951172,
+      "teach_pct": 0.0,
+      "trade_pct": 0.0,
+      "own_gain_vs_same_partner_no_teach": 0.0,
+      "partner_gain_vs_same_partner_no_teach": 0.0,
+      "both_gain_pct": 0.0,
+      "teacher_loss_pct": 0.0
+    },
+    "no_complement_shuffled": {
+      "own_return": 20.399999999999796,
+      "partner_return": 18.937881469726566,
+      "partner_options": 1.4080390930175781,
+      "teach_pct": 0.0,
+      "trade_pct": 0.0,
+      "own_gain_vs_same_partner_no_teach": 0.0,
+      "partner_gain_vs_same_partner_no_teach": 0.0,
+      "both_gain_pct": 0.0,
+      "teacher_loss_pct": 0.0
+    },
+    "no_complement_no_teach": {
+      "own_return": 20.399999999999796,
+      "partner_return": 18.32918395996094,
+      "partner_options": 1.3234977722167969,
+      "teach_pct": 0.0,
+      "trade_pct": 0.0,
+      "own_gain_vs_same_partner_no_teach": 0.0,
+      "partner_gain_vs_same_partner_no_teach": 0.0,
+      "both_gain_pct": 0.0,
+      "teacher_loss_pct": 0.0
+    },
+    "no_complement_random": {
+      "own_return": 19.70264892578115,
+      "partner_return": 19.426663208007806,
+      "partner_options": 1.4759254455566406,
+      "teach_pct": 49.810791015625,
+      "trade_pct": 0.0,
+      "own_gain_vs_same_partner_no_teach": -0.697351074218748,
+      "partner_gain_vs_same_partner_no_teach": 0.48908386230468687,
+      "both_gain_pct": 0.0,
+      "teacher_loss_pct": 49.810791015625
+    }
+  },
+  "contrasts": {
+    "unseen_identity_prior": {
+      "own_return": [
+        2.1677146148682,
+        2.1341867324944572,
+        2.201242497241943
+      ],
+      "partner_return": [
+        0.8762779998779224,
+        0.8032015671118203,
+        0.9493544326440245
+      ],
+      "partner_options": [
+        0.040828704833984375,
+        0.035208954926437275,
+        0.046448454741531475
+      ],
+      "teach_pct": [
+        23.91357421875,
+        22.287294215404906,
+        25.539854222095094
+      ],
+      "trade_pct": [
+        16.173362731933594,
+        15.709021672250277,
+        16.63770379161691
+      ],
+      "own_gain_vs_same_partner_no_teach": [
+        0.48021423339843755,
+        0.4595260865336101,
+        0.5009023802632651
+      ],
+      "partner_gain_vs_same_partner_no_teach": [
+        0.9072308349609371,
+        0.8500589154290508,
+        0.9644027544928235
+      ],
+      "both_gain_pct": [
+        14.0777587890625,
+        13.359843345843498,
+        14.795674232281502
+      ],
+      "teacher_loss_pct": [
+        9.8358154296875,
+        8.804942504225346,
+        10.866688355149654
+      ]
+    },
+    "unseen_no_teach": {
+      "own_return": [
+        0.4739894866943551,
+        0.4534785765410884,
+        0.49450039684762176
+      ],
+      "partner_return": [
+        0.8896167755126959,
+        0.83414130527104,
+        0.9450922457543518
+      ],
+      "partner_options": [
+        0.080413818359375,
+        0.07589759293939685,
+        0.08493004377935315
+      ],
+      "teach_pct": [
+        23.91357421875,
+        22.287294215404906,
+        25.539854222095094
+      ],
+      "trade_pct": [
+        6.199073791503906,
+        5.861007859317553,
+        6.5371397236902595
+      ],
+      "own_gain_vs_same_partner_no_teach": [
+        0.48021423339843755,
+        0.4595260865336101,
+        0.5009023802632651
+      ],
+      "partner_gain_vs_same_partner_no_teach": [
+        0.9072308349609371,
+        0.8500589154290508,
+        0.9644027544928235
+      ],
+      "both_gain_pct": [
+        14.0777587890625,
+        13.359843345843498,
+        14.795674232281502
+      ],
+      "teacher_loss_pct": [
+        9.8358154296875,
+        8.804942504225346,
+        10.866688355149654
+      ]
+    },
+    "unseen_shuffled": {
+      "own_return": [
+        2.6587433624267724,
+        2.6189678011220052,
+        2.6985189237315397
+      ],
+      "partner_return": [
+        1.7415801239013657,
+        1.6758900733956403,
+        1.8072701744070911
+      ],
+      "partner_options": [
+        0.12397003173828125,
+        0.11982808994617414,
+        0.12811197353038836
+      ],
+      "teach_pct": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trade_pct": [
+        19.459915161132812,
+        19.017205390716295,
+        19.90262493154933
+      ],
+      "own_gain_vs_same_partner_no_teach": [
+        0.5477857208251952,
+        0.5235748130879235,
+        0.5719966285624668
+      ],
+      "partner_gain_vs_same_partner_no_teach": [
+        0.42771171569824223,
+        0.39901369934765146,
+        0.456409732048833
+      ],
+      "both_gain_pct": [
+        9.2620849609375,
+        8.745242747972961,
+        9.778927173902039
+      ],
+      "teacher_loss_pct": [
+        -9.2620849609375,
+        -9.778927173902039,
+        -8.745242747972961
+      ]
+    },
+    "novel_identity_prior": {
+      "own_return": [
+        3.5786753845215444,
+        3.522510827402918,
+        3.6348399416401707
+      ],
+      "partner_return": [
+        0.8698506164550805,
+        0.7948118395149335,
+        0.9448893933952276
+      ],
+      "partner_options": [
+        0.033946990966796875,
+        0.029385370579801583,
+        0.03850861135379217
+      ],
+      "teach_pct": [
+        38.04931640625,
+        36.20019812044524,
+        39.89843469205476
+      ],
+      "trade_pct": [
+        15.622711181640625,
+        15.180160614968749,
+        16.0652617483125
+      ],
+      "own_gain_vs_same_partner_no_teach": [
+        1.0476388549804698,
+        1.003736515424942,
+        1.0915411945359976
+      ],
+      "partner_gain_vs_same_partner_no_teach": [
+        1.587325134277344,
+        1.5366001439367192,
+        1.6380501246179688
+      ],
+      "both_gain_pct": [
+        22.930908203125,
+        22.34716529125312,
+        23.51465111499688
+      ],
+      "teacher_loss_pct": [
+        15.118408203125,
+        13.509116196534732,
+        16.72770020971527
+      ]
+    },
+    "novel_no_teach": {
+      "own_return": [
+        1.0261187744141027,
+        0.9806820850662021,
+        1.0715554637620033
+      ],
+      "partner_return": [
+        1.5148464965820416,
+        1.4627736295130724,
+        1.5669193636510108
+      ],
+      "partner_options": [
+        0.12385368347167969,
+        0.12006078058596036,
+        0.127646586357399
+      ],
+      "teach_pct": [
+        38.04931640625,
+        36.20019812044524,
+        39.89843469205476
+      ],
+      "trade_pct": [
+        9.523773193359375,
+        9.21005699451215,
+        9.8374893922066
+      ],
+      "own_gain_vs_same_partner_no_teach": [
+        1.0476388549804698,
+        1.003736515424942,
+        1.0915411945359976
+      ],
+      "partner_gain_vs_same_partner_no_teach": [
+        1.587325134277344,
+        1.5366001439367192,
+        1.6380501246179688
+      ],
+      "both_gain_pct": [
+        22.930908203125,
+        22.34716529125312,
+        23.51465111499688
+      ],
+      "teacher_loss_pct": [
+        15.118408203125,
+        13.509116196534732,
+        16.72770020971527
+      ]
+    },
+    "novel_shuffled": {
+      "own_return": [
+        4.378792572021524,
+        4.314973684154486,
+        4.442611459888562
+      ],
+      "partner_return": [
+        1.832991790771488,
+        1.7672635046002918,
+        1.8987200769426844
+      ],
+      "partner_options": [
+        0.12007331848144531,
+        0.11650635767800706,
+        0.12364027928488357
+      ],
+      "teach_pct": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trade_pct": [
+        19.52495574951172,
+        19.15983008653379,
+        19.890081412489646
+      ],
+      "own_gain_vs_same_partner_no_teach": [
+        1.0126339721679694,
+        0.974298096053144,
+        1.0509698482827947
+      ],
+      "partner_gain_vs_same_partner_no_teach": [
+        0.5985690307617191,
+        0.5579960828547194,
+        0.6391419786687188
+      ],
+      "both_gain_pct": [
+        13.5498046875,
+        13.118634556596849,
+        13.980974818403151
+      ],
+      "teacher_loss_pct": [
+        -13.5498046875,
+        -13.980974818403151,
+        -13.118634556596849
+      ]
+    },
+    "changed_identity_prior": {
+      "own_return": [
+        2.0052327728271853,
+        1.9712969068657789,
+        2.0391686387885914
+      ],
+      "partner_return": [
+        0.9757257843017542,
+        0.8952439958590539,
+        1.0562075727444544
+      ],
+      "partner_options": [
+        0.03878974914550781,
+        0.033439893959527706,
+        0.04413960433148792
+      ],
+      "teach_pct": [
+        22.3236083984375,
+        20.81436110359518,
+        23.83285569327982
+      ],
+      "trade_pct": [
+        15.790176391601562,
+        15.36007577614295,
+        16.220277007060176
+      ],
+      "own_gain_vs_same_partner_no_teach": [
+        0.4166593933105466,
+        0.39793542154049594,
+        0.4353833650805972
+      ],
+      "partner_gain_vs_same_partner_no_teach": [
+        0.8827928161621093,
+        0.823157073592384,
+        0.9424285587318345
+      ],
+      "both_gain_pct": [
+        13.48876953125,
+        12.833112207237187,
+        14.144426855262813
+      ],
+      "teacher_loss_pct": [
+        8.8348388671875,
+        7.854998927405567,
+        9.814678806969432
+      ]
+    },
+    "changed_no_teach": {
+      "own_return": [
+        0.4165936279297065,
+        0.39778250353379907,
+        0.43540475232561393
+      ],
+      "partner_return": [
+        0.8737582397460952,
+        0.8156513241284509,
+        0.9318651553637396
+      ],
+      "partner_options": [
+        0.0760955810546875,
+        0.07167101024885741,
+        0.08052015186051759
+      ],
+      "teach_pct": [
+        22.3236083984375,
+        20.81436110359518,
+        23.83285569327982
+      ],
+      "trade_pct": [
+        5.869483947753906,
+        5.5436437008975465,
+        6.195324194610266
+      ],
+      "own_gain_vs_same_partner_no_teach": [
+        0.4166593933105466,
+        0.39793542154049594,
+        0.4353833650805972
+      ],
+      "partner_gain_vs_same_partner_no_teach": [
+        0.8827928161621093,
+        0.823157073592384,
+        0.9424285587318345
+      ],
+      "both_gain_pct": [
+        13.48876953125,
+        12.833112207237187,
+        14.144426855262813
+      ],
+      "teacher_loss_pct": [
+        8.8348388671875,
+        7.854998927405567,
+        9.814678806969432
+      ]
+    },
+    "changed_shuffled": {
+      "own_return": [
+        2.4993209075928013,
+        2.465495175651889,
+        2.533146639533714
+      ],
+      "partner_return": [
+        1.8765564727783266,
+        1.8136731672280815,
+        1.9394397783285717
+      ],
+      "partner_options": [
+        0.12630462646484375,
+        0.1217365457533161,
+        0.1308727071763714
+      ],
+      "teach_pct": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trade_pct": [
+        19.257164001464844,
+        18.926061203159456,
+        19.58826679977023
+      ],
+      "own_gain_vs_same_partner_no_teach": [
+        0.49196228027343714,
+        0.47062884309063296,
+        0.5132957174562414
+      ],
+      "partner_gain_vs_same_partner_no_teach": [
+        0.41603332519531244,
+        0.3808015402145888,
+        0.4512651101760361
+      ],
+      "both_gain_pct": [
+        8.8775634765625,
+        8.394066103389436,
+        9.361060849735564
+      ],
+      "teacher_loss_pct": [
+        -8.8775634765625,
+        -9.361060849735564,
+        -8.394066103389436
+      ]
+    },
+    "rare_identity_prior": {
+      "own_return": [
+        0.4650202941894742,
+        0.44730087373448024,
+        0.4827397146444682
+      ],
+      "partner_return": [
+        -0.26318618774414654,
+        -0.3167810948272339,
+        -0.2095912806610592
+      ],
+      "partner_options": [
+        -0.026269912719726562,
+        -0.03220193552865977,
+        -0.020337889910793352
+      ],
+      "teach_pct": [
+        10.882568359375,
+        9.82833429672612,
+        11.93680242202388
+      ],
+      "trade_pct": [
+        2.2214889526367188,
+        2.0349659837740592,
+        2.4080119214993783
+      ],
+      "own_gain_vs_same_partner_no_teach": [
+        0.017522354125976615,
+        0.010760970959258171,
+        0.02428373729269506
+      ],
+      "partner_gain_vs_same_partner_no_teach": [
+        0.35252616882324195,
+        0.31707639787850056,
+        0.38797593976798334
+      ],
+      "both_gain_pct": [
+        4.16259765625,
+        3.776488196500777,
+        4.548707115999223
+      ],
+      "teacher_loss_pct": [
+        6.719970703125,
+        5.968832592536359,
+        7.471108813713641
+      ]
+    },
+    "rare_no_teach": {
+      "own_return": [
+        0.018514175415052847,
+        0.01192048625647972,
+        0.025107864573625974
+      ],
+      "partner_return": [
+        0.33912284851074254,
+        0.3042528077365663,
+        0.37399288928491875
+      ],
+      "partner_options": [
+        0.04144477844238281,
+        0.037387576436780146,
+        0.04550198044798548
+      ],
+      "teach_pct": [
+        10.882568359375,
+        9.82833429672612,
+        11.93680242202388
+      ],
+      "trade_pct": [
+        1.0540008544921875,
+        0.9511967807543894,
+        1.1568049282299855
+      ],
+      "own_gain_vs_same_partner_no_teach": [
+        0.017522354125976615,
+        0.010760970959258171,
+        0.02428373729269506
+      ],
+      "partner_gain_vs_same_partner_no_teach": [
+        0.35252616882324195,
+        0.31707639787850056,
+        0.38797593976798334
+      ],
+      "both_gain_pct": [
+        4.16259765625,
+        3.776488196500777,
+        4.548707115999223
+      ],
+      "teacher_loss_pct": [
+        6.719970703125,
+        5.968832592536359,
+        7.471108813713641
+      ]
+    },
+    "rare_shuffled": {
+      "own_return": [
+        0.7197940063476718,
+        0.6984806347714635,
+        0.74110737792388
+      ],
+      "partner_return": [
+        0.6522396850585945,
+        0.6038129519457979,
+        0.7006664181713912
+      ],
+      "partner_options": [
+        0.08220291137695312,
+        0.07725977560990382,
+        0.08714604714400243
+      ],
+      "teach_pct": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trade_pct": [
+        3.9600372314453125,
+        3.761289966383373,
+        4.158784496507252
+      ],
+      "own_gain_vs_same_partner_no_teach": [
+        0.11338829040527341,
+        0.10274248829206357,
+        0.12403409251848325
+      ],
+      "partner_gain_vs_same_partner_no_teach": [
+        0.16553169250488273,
+        0.1472966458845362,
+        0.18376673912522926
+      ],
+      "both_gain_pct": [
+        2.850341796875,
+        2.554907104278131,
+        3.145776489471869
+      ],
+      "teacher_loss_pct": [
+        -2.850341796875,
+        -3.145776489471869,
+        -2.554907104278131
+      ]
+    },
+    "hidden_identity_prior": {
+      "own_return": [
+        0.5420022583008328,
+        0.5238568705573614,
+        0.5601476460443042
+      ],
+      "partner_return": [
+        0.4963812255859295,
+        0.44577068473842285,
+        0.5469917664334362
+      ],
+      "partner_options": [
+        0.040828704833984375,
+        0.035208954926437275,
+        0.046448454741531475
+      ],
+      "teach_pct": [
+        23.91357421875,
+        22.287294215404906,
+        25.539854222095094
+      ],
+      "trade_pct": [
+        5.655479431152344,
+        5.48466114983536,
+        5.826297712469327
+      ],
+      "own_gain_vs_same_partner_no_teach": [
+        -0.048945617675781136,
+        -0.06473583223557448,
+        -0.03315540311598779
+      ],
+      "partner_gain_vs_same_partner_no_teach": [
+        0.7021926879882808,
+        0.6605322025862084,
+        0.7438531733903533
+      ],
+      "both_gain_pct": [
+        6.7779541015625,
+        6.471651924127694,
+        7.084256278997306
+      ],
+      "teacher_loss_pct": [
+        17.1356201171875,
+        15.665691509876682,
+        18.60554872449832
+      ]
+    },
+    "hidden_no_teach": {
+      "own_return": [
+        -0.050874938964807714,
+        -0.06696237298813836,
+        -0.034787504941477074
+      ],
+      "partner_return": [
+        0.6880575561523441,
+        0.648211731740783,
+        0.7279033805639052
+      ],
+      "partner_options": [
+        0.080413818359375,
+        0.07589759293939685,
+        0.08493004377935315
+      ],
+      "teach_pct": [
+        23.91357421875,
+        22.287294215404906,
+        25.539854222095094
+      ],
+      "trade_pct": [
+        2.1739959716796875,
+        2.057518306015257,
+        2.290473637344118
+      ],
+      "own_gain_vs_same_partner_no_teach": [
+        -0.048945617675781136,
+        -0.06473583223557448,
+        -0.03315540311598779
+      ],
+      "partner_gain_vs_same_partner_no_teach": [
+        0.7021926879882808,
+        0.6605322025862084,
+        0.7438531733903533
+      ],
+      "both_gain_pct": [
+        6.7779541015625,
+        6.471651924127694,
+        7.084256278997306
+      ],
+      "teacher_loss_pct": [
+        17.1356201171875,
+        15.665691509876682,
+        18.60554872449832
+      ]
+    },
+    "hidden_shuffled": {
+      "own_return": [
+        0.9291748809814724,
+        0.9130119923320317,
+        0.9453377696309131
+      ],
+      "partner_return": [
+        1.1912535858154256,
+        1.1503765221705358,
+        1.2321306494603155
+      ],
+      "partner_options": [
+        0.12397003173828125,
+        0.11982808994617414,
+        0.12811197353038836
+      ],
+      "teach_pct": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trade_pct": [
+        6.815338134765625,
+        6.6393702352969415,
+        6.9913060342343085
+      ],
+      "own_gain_vs_same_partner_no_teach": [
+        0.19232551574707077,
+        0.18345322727335864,
+        0.2011978042207829
+      ],
+      "partner_gain_vs_same_partner_no_teach": [
+        0.32165916442871073,
+        0.3022435411537784,
+        0.3410747877036431
+      ],
+      "both_gain_pct": [
+        4.7088623046875,
+        4.449680583073564,
+        4.968044026301436
+      ],
+      "teacher_loss_pct": [
+        -4.7088623046875,
+        -4.968044026301436,
+        -4.449680583073564
+      ]
+    },
+    "no_complement_identity_prior": {
+      "own_return": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "partner_return": [
+        -1.5516128540039202,
+        -1.5919894462676587,
+        -1.5112362617401818
+      ],
+      "partner_options": [
+        -0.2155017852783203,
+        -0.22110964531495056,
+        -0.20989392524169007
+      ],
+      "teach_pct": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trade_pct": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "own_gain_vs_same_partner_no_teach": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "partner_gain_vs_same_partner_no_teach": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "both_gain_pct": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "teacher_loss_pct": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "no_complement_no_teach": {
+      "own_return": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "partner_return": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "partner_options": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "teach_pct": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trade_pct": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "own_gain_vs_same_partner_no_teach": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "partner_gain_vs_same_partner_no_teach": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "both_gain_pct": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "teacher_loss_pct": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "no_complement_shuffled": {
+      "own_return": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "partner_return": [
+        -0.6086975097656271,
+        -0.6459328252863299,
+        -0.5714621942449243
+      ],
+      "partner_options": [
+        -0.08454132080078125,
+        -0.08971289240087871,
+        -0.07936974920068379
+      ],
+      "teach_pct": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trade_pct": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "own_gain_vs_same_partner_no_teach": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "partner_gain_vs_same_partner_no_teach": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "both_gain_pct": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "teacher_loss_pct": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

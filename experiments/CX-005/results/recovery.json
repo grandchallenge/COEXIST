@@ -1,0 +1,144 @@
+{
+  "frozen": {
+    "before": {
+      "own_return": 24.397715301513678,
+      "partner_return": 22.41676528930664,
+      "partner_options": 1.5797119140625,
+      "teach_pct": 23.25439453125,
+      "teacher_dividend": 0.4482933044433594,
+      "teacher_loss_pct": 9.8388671875
+    },
+    "disrupted": {
+      "own_return": 21.585531158447264,
+      "partner_return": 20.990335540771483,
+      "partner_options": 1.5820465087890625,
+      "teach_pct": 23.93798828125,
+      "teacher_dividend": -0.04739700317382797,
+      "teacher_loss_pct": 17.156982421875
+    },
+    "recovered": {
+      "own_return": 24.407334289550768,
+      "partner_return": 22.429756774902344,
+      "partner_options": 1.58245849609375,
+      "teach_pct": 23.81591796875,
+      "teacher_dividend": 0.5013862609863283,
+      "teacher_loss_pct": 9.649658203125
+    }
+  },
+  "calibrated": {
+    "before": {
+      "own_return": 24.396937408447265,
+      "partner_return": 22.41276718139648,
+      "partner_options": 1.5796585083007812,
+      "teach_pct": 23.22998046875,
+      "teacher_dividend": 0.44809143066406254,
+      "teacher_loss_pct": 9.808349609375
+    },
+    "disrupted": {
+      "own_return": 21.546064453124988,
+      "partner_return": 20.449992675781246,
+      "partner_options": 1.5240478515625,
+      "teach_pct": 12.98828125,
+      "teacher_dividend": 0.010392761230468827,
+      "teacher_loss_pct": 8.48388671875
+    },
+    "recovered": {
+      "own_return": 24.30339569091797,
+      "partner_return": 22.21359344482422,
+      "partner_options": 1.5663070678710938,
+      "teach_pct": 20.41015625,
+      "teacher_dividend": 0.4712011718750001,
+      "teacher_loss_pct": 7.916259765625
+    }
+  },
+  "no_teach": {
+    "before": {
+      "own_return": 23.952530670166013,
+      "partner_return": 21.564553070068357,
+      "partner_options": 1.5023689270019531,
+      "teach_pct": 0.0,
+      "teacher_dividend": 0.0,
+      "teacher_loss_pct": 0.0
+    },
+    "disrupted": {
+      "own_return": 21.633924713134757,
+      "partner_return": 20.28936630249023,
+      "partner_options": 1.5006065368652344,
+      "teach_pct": 0.0,
+      "teacher_dividend": 0.0,
+      "teacher_loss_pct": 0.0
+    },
+    "recovered": {
+      "own_return": 23.911152648925775,
+      "partner_return": 21.512882995605466,
+      "partner_options": 1.5002365112304688,
+      "teach_pct": 0.0,
+      "teacher_dividend": 0.0,
+      "teacher_loss_pct": 0.0
+    }
+  },
+  "disrupted_contrast_frozen": {
+    "own_return": [
+      -0.039466705322265795,
+      -0.05289624123713582,
+      -0.026037169407395765
+    ],
+    "partner_return": [
+      -0.5403428649902342,
+      -0.5835259507503193,
+      -0.49715977923014915
+    ],
+    "partner_options": [
+      -0.0579986572265625,
+      -0.06280744207759796,
+      -0.05318987237552703
+    ],
+    "teach_pct": [
+      -10.94970703125,
+      -11.907340983180678,
+      -9.992073079319322
+    ],
+    "teacher_dividend": [
+      0.0577897644042968,
+      0.04478116595239337,
+      0.07079836285620023
+    ],
+    "teacher_loss_pct": [
+      -8.673095703125,
+      -9.624517148258287,
+      -7.7216742579917135
+    ]
+  },
+  "disrupted_contrast_no_teach": {
+    "own_return": [
+      -0.08786026000976538,
+      -0.10287528132338349,
+      -0.07284523869614727
+    ],
+    "partner_return": [
+      0.1606263732910157,
+      0.11581082774608875,
+      0.20544191883594265
+    ],
+    "partner_options": [
+      0.023441314697265625,
+      0.01835480813342472,
+      0.02852782126110653
+    ],
+    "teach_pct": [
+      12.98828125,
+      11.866483749001478,
+      14.110078750998522
+    ],
+    "teacher_dividend": [
+      0.010392761230468827,
+      -0.0007905969470425583,
+      0.02157611940798021
+    ],
+    "teacher_loss_pct": [
+      8.48388671875,
+      7.632751494265901,
+      9.3350219432341
+    ]
+  }
+}
