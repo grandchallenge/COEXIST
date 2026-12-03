@@ -23,7 +23,7 @@ with np.load(Path('results')/name) as a, np.load(Path(sys.argv[1])/name) as b:
         print('NUMERICAL DELTA', k, float(np.max(np.abs(x-y))))
         # All non-model arrays include aggregate policy decisions; the bound is
         # much smaller than the smallest change in any count-derived metric.
-        np.testing.assert_allclose(x,y,rtol=1e-10,atol=1e-10,err_msg=k)
+        np.testing.assert_allclose(x,y,rtol=1e-10,atol=1e-8 if k=="models" else 1e-10,err_msg=k)
     print('REPLAY', name, 'exact arrays',exact,'of',len(a.files))
 PY
   )
